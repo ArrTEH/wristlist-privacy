@@ -1,0 +1,32 @@
+WristLIST Privacy Policy
+Last updated: 30 October 2026
+Contact: carbunaru@gmail.com
+
+Scope
+This policy describes the WristLIST Android application and its Garmin Connect IQ companion extension. WristLIST lets you create checklists, run them on your phone or watch, record elapsed times, and optionally collaborate using Dropbox.
+
+Information processed
+The apps process the list names, item titles, notes, colours, item order and completion states you enter. They also store list/item identifiers, synchronization metadata, recorded session dates and elapsed times. Android stores these locally in app preferences; the watch stores its current run and synchronization state locally. Android system backup may include app data according to your device settings.
+
+Phone and Garmin watch
+When you choose Push to device, the phone sends the currently unchecked items and their text notes, identifiers and list colour through Garmin Connect to your paired watch. Completion changes and run timing can return to the paired phone. Phone picture attachments are not sent to Garmin. Garmin's apps and services operate under Garmin's own privacy terms. A public watch complication exposes only an Open launcher shortcut, not your list contents.
+
+Optional Dropbox collaboration
+Dropbox is not needed for local lists. If you connect it, WristLIST uses Dropbox OAuth and processes your Dropbox account identifier/email, selected folder paths or shared-folder identifiers, access credentials and synchronization state. Dropbox authorization grants Full Dropbox access; the implementation operates on folders you select for shared lists. Sharing uploads list names, item titles/text notes, colours, order and checked/deleted states to wristlist.json in Dropbox. Invited collaborators with access can read and edit that list. Invitations use the email addresses you supply. Pictures and timer history are not included in shared-list documents. Dropbox processes data under its own terms and privacy policy.
+
+Dropbox credentials are encrypted using Android Keystore and stored in the app's no-backup storage. WristLIST does not receive your Dropbox password. Disconnecting in WristLIST removes the local connection; you can also revoke authorization in Dropbox account settings. Disconnecting or deleting a local list does not delete existing Dropbox files or remove other people's access. Manage shared files and members in Dropbox or the app's sharing controls.
+
+Dictation
+Dictation uses the speech-recognition provider selected on your Android phone. That provider may send audio to its servers and return recognized text, depending on its settings, installed languages and connectivity. Its own privacy policy applies. WristLIST uses the returned text to add/edit items and does not itself record or retain an audio file. You can add items manually without dictation.
+
+Pictures
+You select optional item pictures through Android's document picker. WristLIST stores persistent read-access references to the selected files and decodes them to display thumbnails/previews. Original images stay with the selected document provider, which may itself be a cloud service. Removing a picture attachment does not delete the original. Picture attachments stay on that phone and are not uploaded by WristLIST's Dropbox synchronization or sent to the watch.
+
+Developer access, advertising and analytics
+The current apps include no advertising or analytics SDK and do not send list contents to a developer-operated server. List data is not sold by the developer. If you email support, your email address, message and attachments are received and used to answer your request. Do not include private list contents unless needed for support.
+
+Retention and your controls
+Local data remains until you remove it or clear/uninstall the app. Uninstalling may permanently lose local data; Android backups or other synchronized copies may remain. You can edit/delete local lists, remove picture attachments, disconnect Dropbox and revoke access in Dropbox settings. Local list deletion retains recorded time history and does not erase a watch copy or remote shared file. Manage remote copies, collaborators and provider backups separately. Recipients may retain copies already received. Contact the support address about information you have sent directly to the developer.
+
+Changes
+This policy may be updated when app behavior changes. The date above identifies this version.
